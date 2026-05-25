@@ -1,7 +1,7 @@
 # BobTheArrow
 ![BobTheArrow](https://i.imgur.com/EUr54Ug.png)
 ## Description
-BobTheArrow is a fully modular multi purpose discord bot.
+BobTheArrow is a fully modular multi purpose Discord bot.
 ## Features
 - Music Player
 - Game statistics retrieval (Marvel Rivals, League of Legends, Warframe)
