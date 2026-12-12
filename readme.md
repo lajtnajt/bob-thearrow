@@ -1,4 +1,4 @@
-# Bob TheArrow
+# Bob the Arrow
 ![BobTheArrow](https://i.imgur.com/EUr54Ug.png)
 ## Description
 Bob TheArrow is a fully modular multi purpose Discord bot.
